@@ -41,8 +41,6 @@ java -cp out Main
 
 ## Updates
 
-The 2022 version was unfinished and didn't compile. It was fixed in December 2026. The first commit has the original code, and the second has the changes:
-
 - Fixed the compile errors and removed two unused draft files
 - Fixed the menu, which rejected every choice
 - Connected the menu options to the item list, orders and profit
