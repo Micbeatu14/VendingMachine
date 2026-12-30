@@ -21,6 +21,7 @@ public class item {
 	private int quantity; //Private int quantity 
 	private double itemPrice; //Private double itemPrice 
 	private double itemCost; //Private double itemCost
+	private String id = ""; //Private String id
 	
 	public void setData(String name, String description, int quantity,
 			double itemPrice, double itemCost) { //Sets the private values equal to the parameters
@@ -34,6 +35,7 @@ public class item {
 	public void copyData(item source) {
 		setData(source.getName(),source.getDescription(),source.getQuantity(),
 				source.getItemPrice(),source.getItemCost());
+		setId(source.getId());
 	}
 	
 	//Returns description
@@ -57,12 +59,21 @@ public class item {
 		return name;
 	}
 	
+	public String getId() { //getter for item id
+		return id;
+	}
+	
+	public void setId(String id) { //setter for item id
+		this.id = id;
+	}
+	
 	//Returns name quantity price and cost of a item formatted nicely
 	public String toString() { 
 		return name +
-				"Quantity: "+ quantity +
-				"Price: "+ itemPrice + 
-				"Cost: "+itemCost;
+				" (ID: "+ id + ", " + description + ")" +
+				" Quantity: "+ quantity +
+				" Price: $"+ itemPrice + 
+				" Cost: $"+itemCost;
 	}
 	
 	//Decreases a specified quantity with a specified value

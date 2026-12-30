@@ -61,7 +61,7 @@ public class Utils {
 		
 	}
 	
-	public static int inputIntegerbetween (String message, int highBound, int lowBound) {
+	public static int inputIntegerbetween (String message, int lowBound, int highBound) {
 		boolean invalidInput = true;
 		int result = 0;
 		while(invalidInput) { //While loop that makes sure the user inputs a value between the high and low bounds

@@ -47,17 +47,17 @@ public class vendingMachine {
 		if(foundPosition !=-1)
 			items[foundPosition].increaseQuantity(quantity); //Increases the quantity
 		else {
-			items[currentLast].setData(itemName,description,quantity,itemCost,itemPrice);
+			items[currentLast].setData(itemName,description,quantity,itemPrice,itemCost);
 			currentLast++;
 		}
 	}
 		public void resizeArray() {
-			size = size*2; //Doubles the size of the array
+			size = Math.max(1, size*2); //Doubles the size of the array
 			item [] tempItems = new item[size];
 			
 			for(int i=0; i<size; i++)
 				tempItems[i]= new item(); //Adds new item
-			for (int i =0; i<size; i++)
+			for (int i =0; i<items.length; i++)
 				tempItems[i].copyData(items[i]); //Sets the item 
 			
 			items = tempItems;
